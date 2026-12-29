@@ -103,7 +103,7 @@ I build **LLM-powered applications**, **agentic workflows** and **cloud-native s
 ![MongoDB](https://img.shields.io/badge/MongoDB-7F1D1D?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-111111?style=for-the-badge&logo=apachekafka&logoColor=white)
 
-**AI & engineering**
+**AI Engineering**
 
 ![LangChain](https://img.shields.io/badge/LangChain-7F1D1D?style=for-the-badge)
 ![OpenAI](https://img.shields.io/badge/OpenAI-991B1B?style=for-the-badge&logo=openai&logoColor=white)
@@ -112,11 +112,6 @@ I build **LLM-powered applications**, **agentic workflows** and **cloud-native s
 
 RAG · ChromaDB · Delta Lake · PySpark · SQL · Microservices · Distributed Systems · CI/CD
 
-## GitHub activity
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mahul22&bg_color=0d1117&color=ff4b4b&line=dc2626&point=ffffff&area=true&hide_border=true" alt="GitHub activity graph" />
 
 </div>
 
