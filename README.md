@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:7f0000,100:ff1f1f&height=210&section=header&text=Mahul%20Gupta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20%26%20Data%20Systems&descSize=19&descAlignY=60" alt="Mahul Gupta — Software Engineer" />
+<img src="./assets/profile-header.svg" width="100%" alt="Mahul Gupta — Software Engineer" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-B91C1C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahul-gupta-068594289/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-991B1B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mahul22.github.io/MG_Portfolio/)
