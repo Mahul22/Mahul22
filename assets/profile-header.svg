@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Mahul Gupta — Software Engineer</title>
+  <desc id="desc">Black and crimson red professional developer banner.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050505"/>
+      <stop offset="0.58" stop-color="#100909"/>
+      <stop offset="1" stop-color="#350707"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B0000"/>
+      <stop offset="0.55" stop-color="#DC2626"/>
+      <stop offset="1" stop-color="#FF4545"/>
+    </linearGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#FFFFFF" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <circle cx="1040" cy="70" r="150" fill="#C1121F" opacity=".18" filter="url(#glow)"/>
+  <path d="M850 0H1200V320H1000L850 0Z" fill="#8B0000" opacity=".12"/>
+  <path d="M0 286H1200" stroke="url(#red)" stroke-width="4"/>
+  <path d="M0 0H16V320H0Z" fill="url(#red)"/>
+  <g opacity=".18" fill="none" stroke="#FF4545" stroke-width="2">
+    <path d="M900 60h190v190H900z"/>
+    <path d="M930 90h190v190H930z"/>
+    <path d="M960 120h190v190H960z"/>
+  </g>
+  <text x="78" y="128" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="1.2">MAHUL GUPTA</text>
+  <rect x="80" y="151" width="76" height="5" rx="2.5" fill="url(#red)"/>
+  <text x="80" y="199" fill="#FF4B4B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="4">SOFTWARE ENGINEER</text>
+  <text x="80" y="239" fill="#D4D4D4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="2.4">BACKEND ENGINEERING  •  APPLIED AI  •  DATA SYSTEMS</text>
+  <text x="1120" y="274" text-anchor="end" fill="#A3A3A3" font-family="Consolas,monospace" font-size="13" letter-spacing="2">BUILD  /  SCALE  /  OPTIMIZE</text>
+</svg>
