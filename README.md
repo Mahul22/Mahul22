@@ -14,9 +14,9 @@
 
 ## About me
 
-I'm an Associate Software Engineer at **Maersk**, working at the intersection of backend engineering, distributed data processing and applied AI.
+I'm working at the intersection of **Backend Engineering**, **Distributed Data Processing** and **Applied AI**.
 
-I build LLM-powered applications, agentic workflows and cloud-native services, with a focus on performance, reliability and maintainability.
+I build **LLM-powered applications**, **agentic workflows** and **cloud-native services**, with a focus on performance, reliability and maintainability.
 
 - Processing **100+ GB of operational data daily** on Azure Databricks.
 - Optimized data pipelines by **~35%** through Spark transformations and Delta Lake migration.
