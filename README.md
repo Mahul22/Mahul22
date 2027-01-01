@@ -123,6 +123,6 @@ I'm interested in collaborating on backend systems, applied AI, data engineering
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:7f0000,100:ff1f1f&height=100&section=footer" alt="" />
+<img width="100%" src="./assets/mahul-footer.png" alt="" />
 
 </div>
