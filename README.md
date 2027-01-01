@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg" width="100%" alt="Mahul Gupta — Software Engineer" />
+<img src="./assets/mahul-header-no-border.png" width="100%" alt="Mahul Gupta — Software Engineer" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-B91C1C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahul-gupta-068594289/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-991B1B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mahul22.github.io/MG_Portfolio/)
